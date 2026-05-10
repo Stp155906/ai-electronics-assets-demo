@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="560" viewBox="0 0 900 560" role="img" aria-labelledby="title desc">
+  <title id="title">555 LED blinker PCB back preview</title>
+  <desc id="desc">Back side preview emphasizing ground return and simple manufacturing labels.</desc>
+  <rect width="900" height="560" fill="#f6f1e8"/>
+  <rect x="110" y="90" width="680" height="380" rx="28" fill="#2f625f" stroke="#202a2c" stroke-width="8"/>
+  <g stroke="#d6a56f" stroke-width="14" fill="none" stroke-linecap="round">
+    <path d="M180 390 H720"/>
+    <path d="M210 180 H450"/>
+    <path d="M450 180 V390"/>
+  </g>
+  <g fill="#fffaf0" opacity="0.92">
+    <circle cx="190" cy="180" r="16"/>
+    <circle cx="450" cy="180" r="16"/>
+    <circle cx="450" cy="390" r="16"/>
+    <circle cx="720" cy="390" r="16"/>
+  </g>
+  <g fill="#fffaf0" font-family="Arial" font-weight="700">
+    <text x="154" y="140" font-size="26">Back Copper</text>
+    <text x="154" y="430" font-size="20">GND return path</text>
+    <text x="520" y="430" font-size="20">Portfolio demo</text>
+  </g>
+</svg>

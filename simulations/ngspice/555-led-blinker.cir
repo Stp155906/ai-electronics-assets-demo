@@ -1,0 +1,30 @@
+* 555 LED blinker portfolio demo
+* Simplified behavioral transient model for a 5 V astable timer.
+
+.param VCC=5
+.param R1=10k
+.param R2=68k
+.param Ctiming=10u
+.param period=1.012
+.param duty=0.535
+
+V1 vcc 0 DC {VCC}
+* PULSE approximates the expected NE555 output from the timing network.
+V555 out 0 PULSE(0 {VCC} 0 1m 1m {period*duty} {period})
+Rled out led 330
+Dled led 0 Dgreen
+Cdec vcc 0 100n
+Rtiming vcc timing {R1}
+Rdis timing discharge {R2}
+C1 timing 0 {Ctiming}
+
+.model Dgreen D(IS=2e-14 N=2.1 RS=8 CJO=2p BV=5 IBV=10u)
+
+.tran 1m 5s
+.control
+run
+wrdata simulations/ngspice/555-led-blinker-results.csv time v(out) i(Rled)
+plot v(out)
+.endc
+
+.end

@@ -1,0 +1,18 @@
+{
+  "project": "AI Electronics Assets Demo",
+  "design": "USB-powered 555 timer LED blinker",
+  "tools": ["KiCad", "LibrePCB", "Ngspice", "Qucs-S"],
+  "asset_types": [
+    "schematic",
+    "pcb_layout",
+    "bom",
+    "spice_netlist",
+    "simulation_result",
+    "manufacturing_export",
+    "documentation"
+  ],
+  "supply_voltage_v": 5,
+  "target_frequency_hz": 0.988,
+  "license": "MIT",
+  "status": "portfolio-demo"
+}

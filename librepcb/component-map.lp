@@ -1,0 +1,12 @@
+(librepcb_component_map
+ (project "555-led-blinker")
+ (source "KiCad demo design")
+ (component (designator "U1") (name "NE555") (role "astable timer"))
+ (component (designator "R1") (value "10k") (role "timing charge resistor"))
+ (component (designator "R2") (value "68k") (role "timing discharge resistor"))
+ (component (designator "R3") (value "330") (role "LED current limit"))
+ (component (designator "C1") (value "10uF") (role "timing capacitor"))
+ (component (designator "C2") (value "100nF") (role "decoupling capacitor"))
+ (component (designator "D1") (value "green") (role "output indicator"))
+ (component (designator "J1") (value "USB 5V") (role "power input"))
+)

@@ -1,0 +1,10 @@
+Designator,Quantity,Value,Description,Package,Notes
+J1,1,USB 5V,USB-C power input connector,USB_C_Receptacle_USB2.0,Power only
+U1,1,NE555,Timer IC,DIP-8,Astable oscillator
+R1,1,10 kOhm,Timing resistor,0603,Sets charge path
+R2,1,68 kOhm,Timing resistor,0603,Sets charge/discharge path
+R3,1,330 Ohm,LED current limiting resistor,0603,About 9 mA at 5 V
+C1,1,10 uF,Timing capacitor,0805,Electrolytic or ceramic
+C2,1,100 nF,Supply decoupling capacitor,0603,Place near U1 VCC/GND
+D1,1,Green LED,Indicator LED,0603,Driven by 555 output
+SW1,1,SPST switch,Power enable switch,SMD switch,Optional board control

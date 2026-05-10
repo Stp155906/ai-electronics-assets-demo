@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="560" viewBox="0 0 900 560" role="img" aria-labelledby="title desc">
+  <title id="title">555 LED blinker PCB front preview</title>
+  <desc id="desc">Front side preview of a compact two-layer PCB with USB input, NE555, timing passives, and LED.</desc>
+  <rect width="900" height="560" fill="#f6f1e8"/>
+  <rect x="110" y="90" width="680" height="380" rx="28" fill="#52654f" stroke="#202a2c" stroke-width="8"/>
+  <g fill="none" stroke="#d6a56f" stroke-width="12" stroke-linecap="round">
+    <path d="M210 180 H430"/>
+    <path d="M430 180 V280 H600"/>
+    <path d="M600 280 H690"/>
+    <path d="M220 390 H690"/>
+    <path d="M360 220 V350"/>
+  </g>
+  <g fill="#fffaf0" stroke="#202a2c" stroke-width="4">
+    <rect x="170" y="225" width="90" height="95" rx="8"/>
+    <rect x="420" y="205" width="150" height="150" rx="10"/>
+    <rect x="304" y="154" width="90" height="34" rx="6"/>
+    <rect x="304" y="214" width="90" height="34" rx="6"/>
+    <rect x="304" y="334" width="90" height="44" rx="6"/>
+    <rect x="604" y="248" width="92" height="48" rx="24"/>
+  </g>
+  <circle cx="724" cy="272" r="24" fill="#8ccf70" stroke="#202a2c" stroke-width="4"/>
+  <g fill="#202a2c" font-family="Arial" font-weight="700">
+    <text x="150" y="132" font-size="28">555 LED BLINKER</text>
+    <text x="184" y="344" font-size="18">USB 5V</text>
+    <text x="458" y="286" font-size="22">NE555</text>
+    <text x="322" y="145" font-size="18">R1</text>
+    <text x="322" y="205" font-size="18">R2</text>
+    <text x="324" y="326" font-size="18">C1</text>
+    <text x="628" y="240" font-size="18">R3</text>
+    <text x="705" y="326" font-size="18">D1</text>
+  </g>
+</svg>
